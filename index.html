@@ -2,21 +2,25 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Embedded Excel</title>
+  <title>Fullscreen Excel Embed</title>
   <style>
-    body {
+    html, body {
       margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
       background-color: #f4f4f4;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
+    }
+    iframe {
+      border: none;
+      width: 100%;
+      height: 100%;
     }
   </style>
 </head>
 <body>
-  <iframe width="402" height="346" frameborder="0" scrolling="no"
-    src="https://theroyalhospitalschool-my.sharepoint.com/personal/oroe_royalhospitalschool_org/_layouts/15/Doc.aspx?sourcedoc={9acdc352-a21a-4b5b-934d-faf4eb896658}&action=embedview&wdAllowInteractivity=False&wdHideGridlines=True&wdHideHeaders=True&wdInConfigurator=True&wdInConfigurator=True">
+  <iframe src="https://theroyalhospitalschool-my.sharepoint.com/personal/oroe_royalhospitalschool_org/_layouts/15/Doc.aspx?sourcedoc={9acdc352-a21a-4b5b-934d-faf4eb896658}&action=embedview&wdAllowInteractivity=False&wdHideGridlines=True&wdHideHeaders=True&wdInConfigurator=True&wdInConfigurator=True">
   </iframe>
 </body>
 </html>
